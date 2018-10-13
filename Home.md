@@ -1,4 +1,4 @@
-# Highcharts TypeScript Declarations (beta)
+# Highcharts TypeScript Declarations (Beta)
 
 ## Bugs
 If you found a problem, please fill here a bug report: https://github.com/highcharts/highcharts-declarations-beta/issues/new
